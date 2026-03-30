@@ -1,14 +1,41 @@
+@import url('https://fonts.googleapis.com');
+
 body {
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
+    font-family: 'Roboto', sans-serif;
+    margin: 0px;
+    padding: 0px;
 }
 
 .header {
     display: flex;
     justify-content: space-between;
+    padding: 16px 240px 16px 240px;
     background-color: #1F2937;
+}
+
+.header-logo {
+    font-size: 24px;
     color: #f9faf8;
+}
+
+.header-link ul {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.header-link li {
+    float: left;
+}
+
+.header-link a {
+    font-size: 18px;
+    color: #E5E7EB;
+    padding-left: 20px;
+    text-decoration: none;
 }
 
 .body {
@@ -19,10 +46,21 @@ body {
 
 .hero-container {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     background-color: #1F2937;
     color: #f9faf8;
 }
+
+.hero-text {
+    width: 400px;
+    height: 200px;
+}
+
+.hero-image {
+    width: 400px;
+    height: 200px;
+}
+
 
 .info-container {
     display: flex;
